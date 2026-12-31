@@ -1,7 +1,7 @@
 window.GATEWAY_DEBATE = {
   "schema": 1,
   "key": "glohima-debate-hour",
-  "revision": "40409400-69c6-4982-ab97-c41a7406c62d",
+  "revision": "02f7ec5a-c2e4-4e4c-8a92-e333e3945b9a",
   "activeYear": "2026-2027",
   "years": {
     "2026-2027": {
@@ -27,7 +27,19 @@ window.GATEWAY_DEBATE = {
                 "attachments": []
               }
             ],
-            "forum": []
+            "forum": [
+              {
+                "id": "0ca6e04a-045b-4af0-85ef-19189be694bb",
+                "ref": "240b0778-739d-43ac-9eb4-7e25d3263c4f",
+                "title": "Sources of Conflict → Set 1 (HB)",
+                "text": "",
+                "url": "https://gloriaeoi123-collab.github.io/gateway-supplements/Gateway_Take_the_Floor_Sources_of_Conflict_Set_1.pdf",
+                "label": "Printable Cards",
+                "topics": "",
+                "images": [],
+                "attachments": []
+              }
+            ]
           },
           "coverage": null
         }
