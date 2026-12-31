@@ -1,7 +1,7 @@
 window.GATEWAY_DEBATE = {
   "schema": 1,
   "key": "glohima-debate-hour",
-  "revision": "a90537d6-2f49-49fa-92d8-c290f036ac4b",
+  "revision": "40409400-69c6-4982-ab97-c41a7406c62d",
   "activeYear": "2026-2027",
   "years": {
     "2026-2027": {
@@ -46,6 +46,21 @@ window.GATEWAY_DEBATE = {
         "url": "https://gloriaeoi123-collab.github.io/gateway-supplements/Gateway_HB_Credential_inflation.pdf",
         "label": "Open worksheet",
         "topics": "Qualifications, employment, bureaucracy",
+        "images": [],
+        "attachments": []
+      }
+    },
+    {
+      "id": "a0961200-9f1d-4aed-8436-f41767d1a422",
+      "section": "forum",
+      "activity": {
+        "id": "b0a2aad9-f1d4-4a84-9d3f-f54a15b90a10",
+        "ref": "240b0778-739d-43ac-9eb4-7e25d3263c4f",
+        "title": "Sources of Conflict → Set 1 (HB)",
+        "text": "",
+        "url": "https://gloriaeoi123-collab.github.io/gateway-supplements/Gateway_Take_the_Floor_Sources_of_Conflict_Set_1.pdf",
+        "label": "Printable Cards",
+        "topics": "",
         "images": [],
         "attachments": []
       }
